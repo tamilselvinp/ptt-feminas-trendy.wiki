@@ -1,1 +1,1 @@
-Ok and yes
+Y N
